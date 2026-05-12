@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lingkarb_Camp - Sewa alat camping berkualitas" />
+  <title>Lingkarb_Camp | Sewa Alat Camping</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== SPLASH SCREEN ==================== -->
+  <div class="splash-screen" id="splashScreen">
+    <div class="splash-content">
+      <!-- Logo Besar Animasi -->
+      <div class="splash-logo-container">
+        <svg class="splash-logo" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="tent-path" d="M100 30L20 160h160L100 30z" fill="#40916c"/>
+          <path class="tent-line" d="M100 50v110" stroke="#1b4332" stroke-width="4" stroke-linecap="round"/>
+          <path class="tent-door" d="M75 160L100 100L125 160" fill="#1b4332" opacity="0.3"/>
+          <circle class="star star-1" cx="45" cy="40" r="3" fill="#95d5b2"/>
+          <circle class="star star-2" cx="155" cy="35" r="2" fill="#74c69d"/>
+          <circle class="star star-3" cx="140" cy="60" r="2.5" fill="#b7e4c7"/>
+          <circle class="star star-4" cx="60" cy="70" r="2" fill="#95d5b2"/>
+          <circle class="star star-5" cx="170" cy="80" r="1.5" fill="#74c69d"/>
+          <path class="ground" d="M0 160 Q50 150 100 160 Q150 170 200 160V200H0Z" fill="#1b4332" opacity="0.4"/>
+          <g class="fire-group">
+            <path d="M95 145c-2-5 0-10 5-10s7 5 5 10" fill="#f59e0b" opacity="0.8"/>
+            <path d="M100 140c-1-4 0-7 3-7s4 3 3 7" fill="#ef4444" opacity="0.6"/>
+          </g>
+        </svg>
+        <div class="logo-glow"></div>
+      </div>
+      <h1 class="splash-title">Lingkarb_<span class="accent">Camp</span></h1>
+      <p class="splash-tagline">Menjelajah Alam Bersama</p>
+      <div class="splash-loader">
+        <div class="loader-track"><div class="loader-fill"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo di Navbar -->
+      <a href="#home" class="nav-logo">
+        <img src="logo.jpeg" alt="Lingkarb_Camp Logo" class="nav-logo-img" />
+        <div class="nav-logo-text">
+          <span class="logo-name">Lingkarb_<span class="logo-accent">Camp</span></span>
+          <span class="logo-subtitle">Sewa Alat Camping</span>
+        </div>
+      </a>
+
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">Tentang</a></li>
+        <li><a href="#katalog" class="nav-link">Katalog</a></li>
+        <li><a href="#cara-sewa" class="nav-link">Cara Sewa</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+
+      <a href="#katalog" class="nav-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12h14"/>
+        </svg>
+        Sewa Sekarang
+      </a>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="home.png" alt="Camping di alam terbuka" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content hero-content-left">
+      <h1 class="hero-title hero-title-left">
+        <span class="title-word">Jelajahi</span>
+        <span class="title-word">Alam</span>
+        <span class="title-word highlight">Bebas</span>
+      </h1>
+
+      <p class="hero-desc hero-desc-left">
+        Sewa peralatan camping premium dengan harga terjangkau.
+        Wujudkan petualangan impianmu bersama Lingkarb_Camp.
+      </p>
+
+      <div class="hero-actions hero-actions-left">
+        <a href="#katalog" class="btn btn-primary">
+          Lihat Katalog
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="#cara-sewa" class="btn btn-outline">Cara Sewa</a>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-down">
+      <div class="mouse"><div class="wheel"></div></div>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- ==================== ABOUT SECTION ==================== -->
+  <section class="about" id="about">
+    <div class="about-container">
+      
+      <!-- Text Content - KIRI -->
+      <div class="about-text-content">
+        <span class="section-badge">Tentang Kami</span>
+        <h2 class="section-title">
+          Partner Terbaik untuk<br>
+          <span class="highlight">Petualanganmu</span>
+        </h2>
+
+        <p class="about-desc">
+          <strong>Lingkarb_Camp</strong> lahir dari kecintaan terhadap alam.
+          Kami menyediakan perlengkapan camping berkualitas premium dengan
+          perawatan maksimal, sehingga kamu bisa fokus menikmati petualangan.
+        </p>
+
+        <p class="about-desc">
+          Dari tenda, carrier, sleeping bag, hingga kompor portable — semua
+          tersedia dalam kondisi prima dan siap menemani perjalananmu.
+        </p>
+
+        <!-- Stats - Dipindah dari Home -->
+        <div class="about-stats">
+          <div class="about-stat">
+            <span class="about-stat-num" data-count="500">6</span>+
+            <span class="about-stat-label">Happy Campers</span>
+          </div>
+          <div class="about-stat-divider"></div>
+          <div class="about-stat">
+            <span class="about-stat-num" data-count="50">50</span>+
+            <span class="about-stat-label">Peralatan</span>
+          </div>
+          <div class="about-stat-divider"></div>
+          <div class="about-stat">
+            <span class="about-stat-num" data-count="4">10</span>+
+            <span class="about-stat-label">Tahun</span>
+          </div>
+        </div>
+
+        <div class="about-features">
+          <div class="feat">
+            <div class="feat-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Peralatan Berkualitas</h4>
+              <p>Brand ternama & terawat</p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="feat-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Harga Terjangkau</h4>
+              <p>Mulai Rp 15.000/hari</p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="feat-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Proses Mudah</h4>
+              <p>Hubungi via WhatsApp</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#katalog" class="btn btn-primary">
+          Lihat Peralatan
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Image - KANAN -->
+      <div class="about-image">
+        <div class="img-wrapper">
+          <img src="about.png"
+               alt="Pengalaman Camping" class="about-img" />
+          <div class="img-overlay"></div>
+          <div class="float-badge rating-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#f59e0b">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+            <span>4.9/5.0</span>
+          </div>
+          <div class="float-badge exp-badge">
+            <span class="big-num">4+</span>
+            <span>Tahun Pengalaman</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== KATALOG ==================== -->
+  <section class="katalog" id="katalog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Katalog</span>
+        <h2 class="section-title">Peralatan <span class="highlight">Camping</span></h2>
+        <p class="section-desc">Pilih peralatan yang kamu butuhkan. Semua dalam kondisi prima.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="tenda">Tenda</button>
+        <button class="filter-btn" data-filter="tas">Tas</button>
+        <button class="filter-btn" data-filter="tidur">Tidur</button>
+        <button class="filter-btn" data-filter="masak">Alat Masak</button>
+        <button class="filter-btn" data-filter="elektronik">Elektronik</button>
+        <button class="filter-btn" data-filter="outfit">Outfit</button>
+        <button class="filter-btn" data-filter="lainnya">Lainnya</button>
+        <button class="filter-btn" data-filter="paket">Paketan</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CARA SEWA ==================== -->
+  <section class="cara-sewa" id="cara-sewa">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Panduan</span>
+        <h2 class="section-title">Cara <span class="highlight">Menyewa</span></h2>
+      </div>
+
+      <div class="steps-row">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <div class="step-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="10" width="36" height="28" rx="3" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="22" r="5" stroke="currentColor" stroke-width="2"/><path d="M26 18h10M26 24h8" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Pilih Barang</h3>
+          <p>Buka katalog dan pilih peralatan yang dibutuhkan</p>
+        </div>
+        <div class="step-arrow">
+          <svg viewBox="0 0 40 20" fill="none"><path d="M0 10h30M26 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <div class="step-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 12h32a4 4 0 014 4v16a4 4 0 01-4 4H12l-4 4V16a4 4 0 014-4z" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="22" r="2" fill="currentColor"/><circle cx="26" cy="22" r="2" fill="currentColor"/><circle cx="34" cy="22" r="2" fill="currentColor"/></svg>
+          </div>
+          <h3>Hubungi Admin</h3>
+          <p>Klik tombol pinjam untuk chat WhatsApp</p>
+        </div>
+        <div class="step-arrow">
+          <svg viewBox="0 0 40 20" fill="none"><path d="M0 10h30M26 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <div class="step-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2"/><path d="M6 16h36" stroke="currentColor" stroke-width="2"/><path d="M16 6v10" stroke="currentColor" stroke-width="2"/><path d="M32 6v10" stroke="currentColor" stroke-width="2"/><path d="M18 28l4 4 8-8" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Konfirmasi Jadwal</h3>
+          <p>Tentukan tanggal pinjam dan ambil barang</p>
+        </div>
+        <div class="step-arrow">
+          <svg viewBox="0 0 40 20" fill="none"><path d="M0 10h30M26 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <div class="step-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6L10 18v20a4 4 0 004 4h20a4 4 0 004-4V18L24 6z" stroke="currentColor" stroke-width="2"/><path d="M18 38V26h12v12" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Ambil Barang</h3>
+          <p>Ambil di lokasi yang disepakati</p>
+        </div>
+        <div class="step-arrow">
+          <svg viewBox="0 0 40 20" fill="none"><path d="M0 10h30M26 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <div class="step-card">
+          <div class="step-num">05</div>
+          <div class="step-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/><path d="M16 24l6 6 10-12" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Pengembalian</h3>
+          <p>Kembalikan sesuai jadwal</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== KONTAK ==================== -->
+  <section class="kontak" id="kontak">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Kontak</span>
+        <h2 class="section-title">Hubungi <span class="highlight">Kami</span></h2>
+      </div>
+
+      <div class="kontak-grid">
+        <div class="kontak-card">
+          <div class="kontak-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 12a4 4 0 014-4h24a4 4 0 014 4v24a4 4 0 01-4 4H12a4 4 0 01-4-4V12z" stroke="currentColor" stroke-width="2"/><path d="M8 12l16 12 16-12" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>WhatsApp</h3>
+          <p>+62 812-3456-7890</p>
+          <a href="https://wa.me/+62 853-7087-8694" target="_blank" class="kontak-link">Chat Sekarang</a>
+        </div>
+        <div class="kontak-card">
+          <div class="kontak-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="10" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="20" r="6" stroke="currentColor" stroke-width="2"/><path d="M14 38c0-5.5 4.5-10 10-10s10 4.5 10 10" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Instagram</h3>
+          <p>@lingkarb_camp</p>
+          <a href="https://www.instagram.com/lingkarb_camp?igsh=bjJoNXJrbmRsaTU0" target="_blank" class="kontak-link">Follow Kami</a>
+        </div>
+        <div class="kontak-card">
+          <div class="kontak-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 4C16 4 10 10 10 18c0 12 14 26 14 26s14-14 14-26c0-8-6-14-14-14z" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="18" r="5" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Lokasi</h3>
+          <p>Jl. Pegunungan No. 42, Bandung</p>
+        </div>
+        <div class="kontak-card">
+          <div class="kontak-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/><path d="M24 12v12l8 4" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Jam Operasional</h3>
+          <p>Senin - Minggu, 08.00 - 21.00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+              <path d="M24 6L4 40h40L24 6z" fill="#40916c"/>
+              <path d="M24 14v26" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <span>Lingkarb_<span class="accent">Camp</span></span>
+          </a>
+          <p>Sewa peralatan camping berkualitas untuk petualanganmu.</p>
+          <div class="footer-socials">
+            <a href="#" class="soc"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"/></svg></a>
+            <a href="#" class="soc"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#katalog">Katalog</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Lingkarb_Camp. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Gambar Produk -->
+  <div class="modal" id="imageModal">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-body">
+      <button class="modal-close" id="modalClose">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <img src="" alt="" id="modalImg" />
+      <div class="modal-info" id="modalInfo"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
